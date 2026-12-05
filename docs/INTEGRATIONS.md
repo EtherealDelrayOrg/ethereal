@@ -18,7 +18,7 @@ build):
 python3 _reference/menu-originals/shrink_images_only.py <client.pdf> <out.pdf>
 ```
 
-Latest run (Nov 20 2026): **24.22 MB → 1.94 MB (8%)**, text character-identical, every aspect ratio
+Latest run (Dec 5 2026): **23.18 MB → 1.89 MB (8%)**, text character-identical, every aspect ratio
 preserved.
 
 **Why that script and not `pymupdf.rewrite_images()` or Ghostscript:** an earlier attempt

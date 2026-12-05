@@ -2,7 +2,7 @@
    COCKTAIL RAIL — the signature drinks as their own block,
    sitting under the hero mural on the homepage.
 
-   Twenty cocktails on an endless rail: five on screen at a
+   Nineteen cocktails on an endless rail: five on screen at a
    time on desktop, three on smaller viewports, the centre one
    standing on a lit bar with its own reflection under it and a
    pool of haze behind it in its own colour. Nothing moves on
@@ -54,52 +54,55 @@
 
   // The first entry is the drink centred when the page loads.
   //
-  // Dead Gorgeous (Halloween Edit) is off the rail out of season, and off the
-  // menu since Nov 2026; its art is still in src/assets/cocktails/. To bring
-  // it back, put this first in the list and re-measure `top` (the value below
-  // is from the October menu):
+  // Seasonal drinks that are off the menu, parked here with their art still in
+  // src/assets/cocktails/. To bring one back, move its row into the list and
+  // re-measure `top` against the menu of the day (the values below are stale).
+  // Dead Gorgeous (Halloween Edit), off since Nov 2026:
   // { slug: 'dead-gorgeous-halloween-edit', name: 'Dead Gorgeous (Halloween Edit)', w: 258, h: 360, k: 1.095, cx: -1.1, page: 3, top: 231,
   //   hi: '#f5c086', mid: '#bd8a57', lo: '#463524' },
+  // Spice Girl (Fall Edit) and Cutie Pie (Fall Edit), off since Dec 2026:
+  // { slug: 'spice-girl-fall-edit-2026-10', name: 'Spice Girl (Fall Edit)', w: 261, h: 360, k: 1.012, cx: 2.7, page: 3, top: 540,
+  //   hi: '#f59349', mid: '#a05322', lo: '#3c2212' },
+  // { slug: 'cutie-pie-fall-edit', name: 'Cutie Pie (Fall Edit)', w: 228, h: 360, k: 0.946, cx: 0.5, page: 3, top: 688,
+  //   hi: '#f5b05f', mid: '#b07334', lo: '#422d18' },
   const COCKTAILS = [
-    { slug: 'arabelle-loves-violets', name: 'Arabelle Loves Violets', w: 322, h: 360, k: 0.957, cx: 7.6, page: 3, top: 1387,
+    { slug: 'arabelle-loves-violets', name: 'Arabelle Loves Violets', w: 322, h: 360, k: 0.957, cx: 7.6, page: 3, top: 1111,
       hi: '#f580a4', mid: '#c75679', lo: '#492430' },
-    { slug: 'eden', name: 'Eden', w: 326, h: 360, k: 1.0, cx: 10.7, page: 3, top: 393,
+    { slug: 'eden', name: 'Eden', w: 326, h: 360, k: 1.0, cx: 10.7, page: 3, top: 522,
       hi: '#f5ef8d', mid: '#c2bd60', lo: '#454326' },
-    { slug: 'cutie-pie-fall-edit', name: 'Cutie Pie (Fall Edit)', w: 228, h: 360, k: 0.946, cx: 0.5, page: 3, top: 688,
-      hi: '#f5b05f', mid: '#b07334', lo: '#422d18' },
-    { slug: 'sex-and-the-city', name: 'Sex and the City', w: 353, h: 360, k: 0.954, cx: 13.1, page: 3, top: 2006,
+    { slug: 'leopard-print', name: 'Leopard Print', w: 215, h: 360, k: 1.006, cx: 1.2, page: 3, top: 982,
+      hi: '#f58d35', mid: '#9e4e16', lo: '#3c210d' },
+    { slug: 'sex-and-the-city', name: 'Sex and the City', w: 353, h: 360, k: 0.954, cx: 13.1, page: 3, top: 1859,
       hi: '#cc4540', mid: '#8d1f1a', lo: '#320f0e' },
-    { slug: 'cloud-9', name: 'Cloud 9', w: 272, h: 360, k: 0.974, cx: 1.4, page: 3, top: 2153,
+    { slug: 'cloud-9', name: 'Cloud 9', w: 272, h: 360, k: 0.974, cx: 1.4, page: 3, top: 2006,
       hi: '#f5e3a8', mid: '#c6b57c', lo: '#46412f' },
-    { slug: 'not-your-average-porn-star', name: 'Not Your Average Porn Star', w: 328, h: 360, k: 1.015, cx: 1.9, page: 3, top: 2889,
+    { slug: 'not-your-average-porn-star', name: 'Not Your Average Porn Star', w: 328, h: 360, k: 1.015, cx: 1.9, page: 3, top: 2742,
       hi: '#f59c47', mid: '#d8792c', lo: '#4f2f15' },
-    { slug: 'peacock-oclock', name: 'Peacock O’Clock', w: 323, h: 360, k: 1.224, cx: 7.7, page: 3, top: 228,
+    { slug: 'peacock-oclock', name: 'Peacock O’Clock', w: 323, h: 360, k: 1.224, cx: 7.7, page: 3, top: 356,
       hi: '#69c6f5', mid: '#3b8fb9', lo: '#1a3542' },
-    { slug: 'mr-mrs-claus-winter-edit', name: 'Mr. & Mrs. Claus (Winter Edit)', w: 231, h: 360, k: 1.015, cx: 4.3, page: 3, top: 816,
+    { slug: 'mr-mrs-claus-winter-edit', name: 'Mr. & Mrs. Claus (Winter Edit)', w: 231, h: 360, k: 1.015, cx: 4.3, page: 3, top: 228,
       hi: '#f59a48', mid: '#a25922', lo: '#3d2412' },
-    { slug: 'italian-affair', name: 'Italian Affair', w: 325, h: 360, k: 1.018, cx: 0.2, page: 3, top: 945,
+    { slug: 'italian-affair', name: 'Italian Affair', w: 325, h: 360, k: 1.018, cx: 0.2, page: 3, top: 669,
       hi: '#f55647', mid: '#85231b', lo: '#33120f' },
-    { slug: 'smokin-hot-2026-11', name: 'Smokin’ Hot', w: 276, h: 360, k: 1.247, cx: -2.5, page: 3, top: 1810,
+    { slug: 'smokin-hot-2026-11', name: 'Smokin’ Hot', w: 276, h: 360, k: 1.247, cx: -2.5, page: 3, top: 1663,
       hi: '#f58c2c', mid: '#c76116', lo: '#4a270d' },
-    { slug: 'make-me-blush', name: 'Make Me Blush', w: 236, h: 360, k: 0.971, cx: 1.7, page: 3, top: 1111,
+    { slug: 'make-me-blush', name: 'Make Me Blush', w: 236, h: 360, k: 0.971, cx: 1.7, page: 3, top: 835,
       hi: '#f59f9e', mid: '#c67473', lo: '#462c2c' },
-    { slug: 'banana-bread-old-fashioned', name: 'Banana Bread Old Fashioned', w: 283, h: 360, k: 0.997, cx: 0.1, page: 3, top: 2429,
+    { slug: 'banana-bread-old-fashioned', name: 'Banana Bread Old Fashioned', w: 283, h: 360, k: 0.997, cx: 0.1, page: 3, top: 2282,
       hi: '#dd9653', mid: '#995e27', lo: '#362412' },
-    { slug: 'spice-girl-fall-edit-2026-10', name: 'Spice Girl (Fall Edit)', w: 261, h: 360, k: 1.012, cx: 2.7, page: 3, top: 540,
-      hi: '#f59349', mid: '#a05322', lo: '#3c2212' },
-    { slug: 'filthy-rich', name: 'Filthy Rich', w: 270, h: 360, k: 0.943, cx: -3.3, page: 3, top: 2576,
+    { slug: 'filthy-rich', name: 'Filthy Rich', w: 270, h: 360, k: 0.943, cx: -3.3, page: 3, top: 2429,
       hi: '#f1c98b', mid: '#a78653', lo: '#3b3121' },
-    { slug: 'passion-ash', name: 'Passion & Ash', w: 198, h: 360, k: 1.103, cx: -2.0, page: 3, top: 1258,
+    { slug: 'passion-ash', name: 'Passion & Ash', w: 198, h: 360, k: 1.103, cx: -2.0, page: 3, top: 1387,
       hi: '#f06e64', mid: '#a63c33', lo: '#3b1916' },
-    { slug: 'vanilla-chanel', name: 'Vanilla & Chanel', w: 214, h: 360, k: 1.025, cx: -0.6, page: 3, top: 2300,
+    { slug: 'vanilla-chanel', name: 'Vanilla & Chanel', w: 214, h: 360, k: 1.025, cx: -0.6, page: 3, top: 2153,
       hi: '#f5b681', mid: '#b98051', lo: '#423021' },
-    { slug: 'palomas-give-you-wings', name: 'Palomas Give You Wings', w: 304, h: 360, k: 0.951, cx: 5.8, page: 3, top: 3055,
+    { slug: 'palomas-give-you-wings', name: 'Palomas Give You Wings', w: 304, h: 360, k: 0.951, cx: 5.8, page: 3, top: 2908,
       hi: '#f5b19a', mid: '#c7866f', lo: '#49332c' },
-    { slug: 'pearfection', name: 'Pearfection', w: 213, h: 360, k: 1.233, cx: 1.6, page: 3, top: 1534,
+    { slug: 'pearfection', name: 'Pearfection', w: 213, h: 360, k: 1.233, cx: 1.6, page: 3, top: 1258,
       hi: '#f5b066', mid: '#c7853d', lo: '#47321b' },
-    { slug: 'tipsy-peach', name: 'Tipsy Peach', w: 316, h: 360, k: 1.003, cx: -0.6, page: 3, top: 1663,
+    { slug: 'tipsy-peach', name: 'Tipsy Peach', w: 316, h: 360, k: 1.003, cx: -0.6, page: 3, top: 1516,
       hi: '#f58a56', mid: '#b55729', lo: '#402214' },
-    { slug: 'spritz-me-im-fancy', name: 'Spritz Me, I’m Fancy', w: 270, h: 360, k: 1.148, cx: 12.9, page: 3, top: 2724,
+    { slug: 'spritz-me-im-fancy', name: 'Spritz Me, I’m Fancy', w: 270, h: 360, k: 1.148, cx: 12.9, page: 3, top: 2576,
       hi: '#f58861', mid: '#c55d38', lo: '#462519' },
   ];
 
@@ -147,7 +150,7 @@
       const a = document.createElement('a');
       a.className = 'cocktail-slide';
       // PDF Open Parameters, to land on the drink's own entry rather than the
-      // top of a 3255pt page. `top` = the name's y on the page minus 70pt;
+      // top of a 3108pt page. `top` = the name's y on the page minus 70pt;
       // re-measure every drink whenever the menu PDF is re-issued.
       //
       // `top` is measured DOWNWARD from the top of the page, which is not what
@@ -182,7 +185,7 @@
       // and smokin-hot-2026-11.
       const src = `/src/assets/cocktails/${d.slug}.webp`;
       // Only the ones that start on screen load up front. The rest are lazy:
-      // twenty drinks is ~560 KB, and plenty of visitors never reach this
+      // nineteen drinks is ~530 KB, and plenty of visitors never reach this
       // block at all — no reason to spend that on every homepage view.
       const global = c * N + k;
       const eager  = global >= HOME - 2 && global <= HOME + 2;

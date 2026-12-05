@@ -40,7 +40,7 @@ Tracks what content exists, what's pending, and what needs to be provided by the
 | Hero text / tagline | ❓ | |
 | "About in one line" subheader | ❓ | |
 | Featured imagery | ❓ | Food, interior, ambiance |
-| Cocktail illustrations | ✅ | 21 cut-outs in `src/assets/cocktails/` (14 AI-restyled, 7 colour-graded to match — see DESIGN_SYSTEM.md), one per signature drink; 20 are on the homepage rail, with Dead Gorgeous (Halloween Edit) held back out of season. Each is measured (optical size, visual centre, sampled colour) in `src/js/cocktail-rail.js` — **a new or replaced drink needs those numbers re-measured**, not just a new file dropped in |
+| Cocktail illustrations | ✅ | 22 cut-outs in `src/assets/cocktails/` (14 AI-restyled, 8 colour-graded to match — see DESIGN_SYSTEM.md), one per signature drink; 19 are on the homepage rail, with the off-menu seasonal ones (Dead Gorgeous, Spice Girl, Cutie Pie) parked in `cocktail-rail.js`. Each is measured (optical size, visual centre, sampled colour) in `src/js/cocktail-rail.js` — **a new or replaced drink needs those numbers re-measured**, not just a new file dropped in |
 | Cocktail descriptions | ⏳ | The rail shows the name only and links into the PDF menu for the rest. Would need short copy per drink if we ever want it on the page |
 | CTA buttons copy | ❓ | e.g., "Reserve a Table", "View Menu" |
 
