@@ -5,8 +5,18 @@
 /about          /pages/about.html         200
 /shop           /pages/shop.html          200
 /careers        /pages/careers.html       200
-/contact        /pages/contact.html       200
 /reservations   /pages/reservations.html  200
+
+# Contact page retired (Dec 2026): nothing in the nav or footer linked to it, and its
+# CARTO map broke when CARTO started requiring an API key. The footer already carries
+# the email and phone. 301 to the homepage so old bookmarks and search results land
+# somewhere real. The file stays in the repo; restore the old line
+# `/contact  /pages/contact.html  200` and delete these three to bring it back.
+# The ! is needed on the two /pages/ paths because they match a real file (see the
+# force-flag note below).
+/contact             /   301
+/pages/contact.html  /   301!
+/pages/contact       /   301!
 
 # No /* -> /404.html rule needed here: Cloudflare serves a root 404.html for
 # unmatched paths natively (not_found_handling in wrangler.jsonc below), and a
