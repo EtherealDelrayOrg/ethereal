@@ -699,6 +699,15 @@ site-header, site-footer { display: contents; }
 .footer-contact a {
   transition: color var(--transition-fast);
 }
+/* Phone-line hours, tucked under the number. Smaller than the lines around it so it
+   reads as a note on the number, not a separate contact method; same ivory-dark
+   colour because that tone was already brightened for legibility on near-black. */
+.footer-contact .footer-phone-hours {
+  font-size: 13px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.35rem;
+}
 /* :not() here matters — .footer-reserve-link is an <a> inside .footer-contact, so
    without this exclusion this rule's extra `a` type selector out-specifies
    .footer-reserve-link:hover's own color, silently winning and leaving brass-on-brass
