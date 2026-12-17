@@ -102,6 +102,7 @@
             <h3>Contact</h3>
             <p><a href="mailto:info@etherealdelray.com">info@etherealdelray.com</a></p>
             <p><a href="tel:+15612702738">(561) 270-2738</a></p>
+            <p class="footer-phone-hours">Calls taken daily &middot; 1pm – 11pm</p>
             <a href="https://resy.com/cities/delray-beach-fl/venues/ethereal" class="footer-reserve-link" data-resy-book>Reserve a Table</a>
           </div>
         </div>
